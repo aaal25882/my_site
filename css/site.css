@@ -448,6 +448,8 @@ img, video { display: block; max-width: 100%; }
 .work {
   --c: #fff;
   position: relative;
+  display: flex;
+  flex-direction: column;
   padding: 26px 24px;
   border-radius: 22px;
   background: rgba(255, 255, 255, 0.035);
@@ -461,6 +463,7 @@ img, video { display: block; max-width: 100%; }
 }
 .work-n {
   display: inline-block;
+  align-self: flex-start;
   margin-bottom: 14px;
   padding: 3px 10px;
   border-radius: 999px;
@@ -486,14 +489,26 @@ img, video { display: block; max-width: 100%; }
 
 .work-link {
   display: inline-block;
-  margin-top: 16px;
+  align-self: flex-start;
+  margin-top: auto;
+  padding-top: 16px;
   color: var(--c);
   font-size: 13.5px;
   font-weight: 600;
   transition: opacity 0.2s ease;
 }
 .work-link:hover { opacity: 0.75; }
-.work-links { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.work-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin-top: auto;
+  padding-top: 16px;
+}
+.work-links .work-link {
+  margin-top: 0;
+  padding-top: 0;
+}
 
 /* عنوان هر گروه پروژه — اکوسیستم آئورا، کارهای دیگر */
 .works-g {
