@@ -5,6 +5,16 @@
 
 ---
 
+## نسخه‌ی ۱.۳.۱ — ۲ دی ۱۴۰۵
+
+**بازنویسی کامل و مستند `assets/resume-amirali-arjmand-lari.pdf` بر اساس لاگ تغییرات همه‌ی مخازن (`aora` ۳.۱۱۰، `hayrat`، `barnamerizi_app` ۱.۳۳، `aora-mobile` ۱.۱۱، `sayeh` ۰.۵، `kaftarchi` ۰.۱۱، `aasscharity.ir` ۴.۱۲، `daii_javad` ۱.۱، `arayeshgah`، `kontrol_teraphic` و `jahanfolad`).**
+
+- افزودن جزئیات واقعی زیرساخت ابری و DevOps (رانر کانتینر Docker، دیتابیس PostgreSQL ایزوله، Garage S3، سرور ایمیل Stalwart/Roundcube، DNS خودکار ابر آروان، خط فرمان دوزبانه)، امنیت نشست‌ها (`AES-256-GCM`، نشست تک‌میزبانی، OTP، زیبال/مایکت)، اپ‌های بومی (`Flutter / React Native / Capacitor / Electron` و هسته‌ی `Go/sing-box` سایه)، فرم‌ساز شرطی، صفحه‌ساز دیداری و `خیریه ۴.۱۲` در کنار مهندسی هوش مصنوعی، فاین‌تیون LLM و کنترل هوشمند ترافیک شهری.
+- حفظ خروجی تک‌صفحه‌ای A4 برداری با موتور رزومه‌استودیو (`left-sidebar` + `graphite`، `overflow: false`، `917 KB`).
+- به‌روزرسانی شماره‌ی نسخه در پانویس `index.html` به `۱.۳.۱`.
+
+فایل‌ها: `assets/resume-amirali-arjmand-lari.pdf`، `index.html`، `docs/WHATS-NEW.md`، `docs/WHATS-NEW-TECH.md`
+
 ## نسخه‌ی ۱.۳.۰ — ۲ دی ۱۴۰۵
 
 **به‌روزرسانی سایت شخصی با محوریت مهندسی هوش مصنوعی و فاین‌تیون مدل‌های زبانی، و بازتولید کامل فایل PDF رزومه با موتور رزومه‌استودیو.**
